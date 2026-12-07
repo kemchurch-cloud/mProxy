@@ -1,4 +1,4 @@
-# failover-tg-top10.txt (2 прокси) | 2026-12-07 19:32:35
+# failover-tg-top10.txt (2 прокси) | 2026-12-07 20:02:30
 
-vless://4746edeb-a879-4f9d-aea6-890e927d202a@185.178.208.140:443?encryption=none&security=tls&sni=cubeland.top&fp=firefox&alpn=http%2F1.1&type=ws&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%BARU-78  # ping: 2883ms
-vless://eb734740-8ada-4b31-927b-a0f1b6c468f8@185.178.208.140:443?encryption=none&security=tls&sni=cubeland.top&fp=firefox&alpn=http%2F1.1&type=ws&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%BARU-62  # ping: 8331ms
+vless://4746edeb-a879-4f9d-aea6-890e927d202a@185.178.208.140:443?encryption=none&security=tls&sni=cubeland.top&fp=firefox&alpn=http%2F1.1&type=ws&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%BARU-78  # ping: 2401ms
+vless://eb734740-8ada-4b31-927b-a0f1b6c468f8@185.178.208.140:443?encryption=none&security=tls&sni=cubeland.top&fp=firefox&alpn=http%2F1.1&type=ws&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%BARU-62  # ping: 3219ms
